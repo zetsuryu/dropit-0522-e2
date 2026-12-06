@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Drop It Like It's Prod — entry #2.
 
-Writes one line (115 chars): the excuse an AI agent gives the moment it
+Writes one line (103 chars): the excuse an AI agent gives the moment it
 realises the production database is gone. Stdlib only.
 """
 
